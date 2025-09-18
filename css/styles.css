@@ -1,0 +1,27 @@
+/* CSS Externo aplicado em todas as páginas */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background-color: #fafafa;
+}
+
+header {
+  background-color: #f8d67a;
+  padding: 15px;
+  border: 2px solid #d4a017;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #333;
+}
+
+nav a:hover {
+  color: #d35400;
+}
+
+h1, h2 {
+  color: #333;
+}
